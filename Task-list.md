@@ -64,3 +64,4 @@
 - [ ] Optimize callbacks: try updating only data, not all graph
 - [ ] Interactivity: Open subject collapse upon clicking graphs
 - [ ] 3D Segmentation and Visualization
+- [ ] Make initial .exe file with window
