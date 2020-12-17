@@ -38,20 +38,20 @@
 - [X] ~~Export all structured parcellation data~~
 - [X] ~~Fix 'Fissure plot' proportions~~
 - [X] ~~Add exit button to Quality and Subject collapse~~
-- [ ] Add parcellation visualization to Subject collapse
-- [ ] Quality collapse: Update plots when 'Remove' is pressed
-- [ ] Fix quality counter
-- [ ] Put dropdown title/drops in the same Div
 - [ ] Add scalar selection to quality collapse
 - [ ] On callback: Update tables before graphs
 
 #### Relevant
 - [X] ~~Fix parent folder input bug~~
 - [X] ~~Add port selection flag to argparse~~
-- [ ] Implement mask uploading
+- [X] ~~Put dropdown title/drops in the same Div~~
 - [X] ~~Change tab name and icon~~
-- [ ] Fix 'Thickness' function bug
 - [X] ~~Add button to scatter plots and scatter matrix to show trending lines~~
+- [ ] Implement mask uploading
+- [ ] Fix 'Thickness' function bug
+- [ ] Add parcellation visualization to Subject collapse
+- [ ] Quality collapse: Update plots when 'Remove' is pressed
+- [ ] Fix quality counter
 - [ ] Quality collapse stuff: 
     - [ ] Add reload '↻' button
     - [ ] Add 'Select all' button
