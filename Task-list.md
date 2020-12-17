@@ -48,11 +48,12 @@
 - [X] ~~Change tab name and icon~~
 - [X] ~~Add button to scatter plots and scatter matrix to show trending lines~~
 - [X] ~~Fix 'open_subject_collapse' callback problem with initial callback~~ 
+- [X] ~~Fix quality container callback problem with initial callback~~
 - [ ] Implement mask uploading
 - [ ] Fix 'Thickness' function bug
 - [ ] Add parcellation visualization to Subject collapse
 - [ ] Quality collapse: Update plots when 'Remove' is pressed
-- [ ] Fix quality counter
+- [X] ~~Remove quality counter~~
 - [ ] Quality collapse stuff: 
     - [ ] Add reload '↻' button
     - [ ] Add 'Select all' button
