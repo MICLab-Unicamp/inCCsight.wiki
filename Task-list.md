@@ -16,8 +16,8 @@
 - [ ] 'How to use' documentation
    - [ ] How to call Docker image: be aware of flags and syntax
    - [ ] What are the Docker flags required and why
-   - [X] How to use inCCsight flags
-   - [X] Section: Import extra data
+   - [X] ~~How to use inCCsight flags~~
+   - [X] ~~Section: Import extra data~~
    - [ ] Section: External masks
 - [ ] 'How to interpret data' documentation
 - [ ] 'How to develop' documentation: maybe use Confluence? or git docs?
@@ -47,18 +47,18 @@
 
 #### Relevant
 - [X] ~~Fix parent folder input bug~~
-- [X] Add port selection flag to argparse
+- [X] ~~Add port selection flag to argparse~~
 - [ ] Implement mask uploading
-- [X] Change tab name and icon
+- [X] ~~Change tab name and icon~~
 - [ ] Fix 'Thickness' function bug
-- [ ] Add button to scatter plots and scatter matrix to show trending lines
-- [ ] Add table with p-values
+- [X] ~~Add button to scatter plots and scatter matrix to show trending lines~~
 - [ ] Quality collapse stuff: 
     - [ ] Add reload '↻' button
     - [ ] Add 'Select all' button
 - [ ] 'Export all data' stuff (use modal?):
     - [ ] Add 'Group by category' option
     - [ ] Add 'Include segmentation data' option
+- [ ] Add table with p-values
 - [ ] Fix reactive layout
 
 #### Future?
