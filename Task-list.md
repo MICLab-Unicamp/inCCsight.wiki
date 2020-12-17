@@ -1,1 +1,63 @@
-Welcome to the inCCsight wiki!
+## Task list (after 17/12)
+
+### General
+- [X] ~~Dockerize so it works in Windows (and mac)~~
+- [ ] Test in iOS (Letícia)
+- [ ] Evaluate with health professional (Paulo)
+   - [X] Overview (16/12/2020)
+   - [ ] Install and how to use (to be scheduled)
+- [ ] Evaluate with MICLabers (Gustavo, Rafa, Diedre)
+- [ ] Register software [INOVA Unicamp](https://www.inova.unicamp.br/registro-de-software-2/)
+
+#### Documentation
+- [ ] 'How to install' documentation
+   - [ ] How to install Docker
+   - [ ] How to find and download inCCsight repo
+- [ ] 'How to use' documentation
+   - [ ] How to call Docker image: be aware of flags and syntax
+   - [ ] What are the Docker flags required and why
+   - [X] How to use inCCsight flags
+   - [X] Section: Import extra data
+   - [ ] Section: External masks
+- [ ] 'How to interpret data' documentation
+- [ ] 'How to develop' documentation: maybe use Confluence? or git docs?
+   - [ ] Program structure (Dash framework)
+   - [ ] Segmentation and parcellation functions
+   - [ ] . . . 
+
+#### Validation
+- [ ] Parcel. gray zone study: Make table comparing Parcellation strategy x Mids./Axis/Max points
+- [ ] Check which validation was used in each segmentation and parcellation:
+   - [ ] Get public data (OASIS?)
+   - [ ] Segment and parcellate, compare results
+
+### Bugs/Development
+
+#### Non crucial
+- [ ] Fix files name bug (segm_roqs_data **.npy** .nii.gz)
+- [X] ~~Export all structured parcellation data~~
+- [X] ~~Fix 'Fissure plot' proportions~~
+- [X] ~~Add exit button to Quality and Subject collapse~~
+- [ ] Add parcellation visualization to Subject collapse
+- [ ] Quality collapse: Update plots when 'Remove' is pressed
+- [ ] Fix quality counter
+- [ ] Put dropdown title/drops in the same Div
+- [ ] Add scalar selection to quality collapse
+
+#### Relevant
+- [ ] Implement mask uploading
+- [ ] Change 'Dash' name in tab
+- [ ] Fix 'Thickness' function bug
+- [ ] Add button to scatter plots and scatter matrix to show trending lines
+- [ ] Quality collapse stuff: 
+    - [ ] Add reload '↻' button
+    - [ ] Add 'Select all' button
+- [ ] 'Export all data' stuff (use modal?):
+    - [ ] Add 'Group by category' option
+    - [ ] Add 'Include segmentation data' option
+- [ ] Fix reactive layout
+
+#### Future?
+- [ ] Optimize callbacks: try updating only data, not all graph
+- [ ] Interactivity: Open subject collapse upon clicking graphs
+- [ ] 3D Segmentation and Visualization
