@@ -52,6 +52,7 @@
 - [X] Change tab name and icon
 - [ ] Fix 'Thickness' function bug
 - [ ] Add button to scatter plots and scatter matrix to show trending lines
+- [ ] Add table with p-values
 - [ ] Quality collapse stuff: 
     - [ ] Add reload '↻' button
     - [ ] Add 'Select all' button
