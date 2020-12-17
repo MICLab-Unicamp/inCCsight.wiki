@@ -49,7 +49,7 @@
 - [X] ~~Fix parent folder input bug~~
 - [X] Add port selection flag to argparse
 - [ ] Implement mask uploading
-- [ ] Change 'Dash' name in tab
+- [X] Change tab name and icon
 - [ ] Fix 'Thickness' function bug
 - [ ] Add button to scatter plots and scatter matrix to show trending lines
 - [ ] Quality collapse stuff: 
