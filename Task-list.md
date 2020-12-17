@@ -47,6 +47,7 @@
 
 #### Relevant
 - [X] ~~Fix parent folder input bug~~
+- [ ] Add arg flag to argparse
 - [ ] Implement mask uploading
 - [ ] Change 'Dash' name in tab
 - [ ] Fix 'Thickness' function bug
