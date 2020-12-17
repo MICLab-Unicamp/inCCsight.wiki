@@ -43,6 +43,7 @@
 - [ ] Fix quality counter
 - [ ] Put dropdown title/drops in the same Div
 - [ ] Add scalar selection to quality collapse
+- [ ] On callback: Update tables before graphs
 
 #### Relevant
 - [ ] Implement mask uploading
