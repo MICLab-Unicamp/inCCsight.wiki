@@ -47,6 +47,7 @@
 - [X] ~~Put dropdown title/drops in the same Div~~
 - [X] ~~Change tab name and icon~~
 - [X] ~~Add button to scatter plots and scatter matrix to show trending lines~~
+- [X] ~~Fix 'open_subject_collapse' callback problem with initial callback~~ 
 - [ ] Implement mask uploading
 - [ ] Fix 'Thickness' function bug
 - [ ] Add parcellation visualization to Subject collapse
