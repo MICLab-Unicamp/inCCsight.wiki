@@ -46,7 +46,7 @@
 - [ ] On callback: Update tables before graphs
 
 #### Relevant
-- [ ] Fix parent folder input bug
+- [X] ~~Fix parent folder input bug~~
 - [ ] Implement mask uploading
 - [ ] Change 'Dash' name in tab
 - [ ] Fix 'Thickness' function bug
