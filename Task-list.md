@@ -6,6 +6,7 @@
 - [ ] Evaluate with health professional (Paulo)
    - [X] Overview (16/12/2020)
    - [ ] Install and how to use (to be scheduled)
+- [ ] Evaluate with Medical Physicist (Bruno)
 - [ ] Evaluate with MICLabers (Gustavo, Rafa, Diedre)
 - [ ] Register software [INOVA Unicamp](https://www.inova.unicamp.br/registro-de-software-2/)
 
@@ -40,6 +41,7 @@
 - [X] ~~Add exit button to Quality and Subject collapse~~
 - [ ] Add scalar selection to quality collapse
 - [ ] On callback: Update tables before graphs
+- [ ] Print configuration before start processing (add comment on how to interrupt program, consider OS)
 
 #### Relevant
 - [X] ~~Fix parent folder input bug~~
@@ -62,6 +64,9 @@
     - [ ] Add 'Include segmentation data' option
 - [ ] Add table with p-values
 - [ ] Fix reactive layout
+
+#### Catch/raise Errors
+- [X] ~~'No subjects imported'~~
 
 #### Future?
 - [ ] Optimize callbacks: try updating only data, not all graph
