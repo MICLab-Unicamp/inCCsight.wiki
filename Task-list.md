@@ -54,11 +54,11 @@
 - [ ] Implement mask uploading
 - [ ] Fix 'Thickness' function bug
 - [ ] Add parcellation visualization to Subject collapse
-- [ ] Quality collapse: Update plots when 'Remove' is pressed
 - [X] ~~Remove quality counter~~
-- [ ] Quality collapse stuff: 
+- [X] ~~Quality collapse stuff:~~ 
     - [X] ~~Add 'Restore removed' button~~
-    - [ ] Add 'Select all' button
+    - [X] ~~Add 'Select all' button~~
+    - [X] ~~Update plots when 'Remove' is pressed~~
 - [ ] 'Export all data' stuff (use modal?):
     - [ ] Add 'Group by category' option
     - [ ] Add 'Include segmentation data' option
