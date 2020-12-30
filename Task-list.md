@@ -35,7 +35,7 @@
 ### Bugs/Development
 
 #### Non crucial
-- [ ] Fix files name bug (segm_roqs_data **.npy** .nii.gz)
+- [X] ~~Fix files name bug (segm_roqs_data **.npy** .nii.gz)~~
 - [X] ~~Export all structured parcellation data~~
 - [X] ~~Fix 'Fissure plot' proportions~~
 - [X] ~~Add exit button to Quality and Subject collapse~~
