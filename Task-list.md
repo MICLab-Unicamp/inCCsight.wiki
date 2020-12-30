@@ -64,6 +64,7 @@
     - [ ] Add 'Include segmentation data' option
 - [ ] Add table with p-values
 - [ ] Fix reactive layout
+- [ ] Add Loading property to graphs/tables
 
 #### Catch/raise Errors
 - [X] ~~'No subjects imported'~~
