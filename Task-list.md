@@ -57,7 +57,7 @@
 - [ ] Quality collapse: Update plots when 'Remove' is pressed
 - [X] ~~Remove quality counter~~
 - [ ] Quality collapse stuff: 
-    - [ ] Add reload '↻' button
+    - [X] ~~Add 'Restore removed' button~~
     - [ ] Add 'Select all' button
 - [ ] 'Export all data' stuff (use modal?):
     - [ ] Add 'Group by category' option
