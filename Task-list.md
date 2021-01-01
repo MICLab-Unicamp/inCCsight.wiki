@@ -59,9 +59,10 @@
     - [X] ~~Add 'Restore removed' button~~
     - [X] ~~Add 'Select all' button~~
     - [X] ~~Update plots when 'Remove' is pressed~~
-- [ ] 'Export all data' stuff (use modal?):
-    - [ ] Add 'Group by category' option
-    - [ ] Add 'Include segmentation data' option
+- [X] 'Export all data' stuff (use modal?):
+    - [X] Add 'Group by category' option
+    - [X] Add 'Include segmentation data' option
+    - [ ] Add 'Include Std.Dev' option
 - [ ] Add table with p-values
 - [ ] Fix reactive layout
 - [ ] Add Loading property to graphs/tables
