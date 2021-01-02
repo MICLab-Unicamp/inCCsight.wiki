@@ -60,6 +60,7 @@
     - [X] ~~Add 'Group by category' option~~
     - [X] ~~Add 'Include segmentation data' option~~
     - [X] ~~Add 'Include Std.Dev' option~~
+- [X ] ~~Add .gitignore file and apply it~~
 - [ ] Fix reactive layout
     - [X] ~~Fix zoom loading (make it 80%)~~
     - [X] ~~Fix banner in small screens~~
