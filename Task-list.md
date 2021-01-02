@@ -69,7 +69,7 @@
     - [ ] Fix quality collapse in small screens
     - [ ] Fix graph rows in small screens
 - [X] ~~Add Loading property to graphs/tables~~
-- [ ] Implement mask uploading
+- [X] ~~Implement mask uploading~~
 - [ ] Fix 'Thickness' function bug
 - [ ] Add parcellation visualization to Subject collapse
 - [ ] Add p-values to tables
