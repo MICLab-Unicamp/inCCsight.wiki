@@ -73,6 +73,10 @@
 - [ ] Fix 'Thickness' function bug
 - [ ] Add parcellation visualization to Subject collapse
 - [ ] Add p-values to tables
+- [ ] Quality control using statistical outliers
+    - [ ] Implement outlier detection
+    - [ ] Indicate quality control parameter in the Quality collapse
+- [ ] Make 'Remove subject' button in Subject collapse work
 
 #### Catch/raise Errors
 - [X] ~~'No subjects imported'~~
