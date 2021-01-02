@@ -75,3 +75,4 @@
 - [ ] Interactivity: Open subject collapse upon clicking graphs
 - [ ] 3D Segmentation and Visualization
 - [ ] Make initial .exe file with window
+- [ ] Clean code: put css stuff on css file
