@@ -51,9 +51,6 @@
 - [X] ~~Add button to scatter plots and scatter matrix to show trending lines~~
 - [X] ~~Fix 'open_subject_collapse' callback problem with initial callback~~ 
 - [X] ~~Fix quality container callback problem with initial callback~~
-- [ ] Implement mask uploading
-- [ ] Fix 'Thickness' function bug
-- [ ] Add parcellation visualization to Subject collapse
 - [X] ~~Remove quality counter~~
 - [X] ~~Quality collapse stuff:~~ 
     - [X] ~~Add 'Restore removed' button~~
@@ -63,9 +60,18 @@
     - [X] ~~Add 'Group by category' option~~
     - [X] ~~Add 'Include segmentation data' option~~
     - [X] ~~Add 'Include Std.Dev' option~~
-- [ ] Add table with p-values
 - [ ] Fix reactive layout
+    - [ ] Fix zoom loading (make it 80%)
+    - [X] ~~Fix banner in small screens~~
+    - [X] ~~Fix subject list/counter card position in small screens~~
+    - [ ] Fix subject collapse in small screens
+    - [ ] Fix quality collapse in small screens
+    - [ ] Fix graph rows in small screens
 - [ ] Add Loading property to graphs/tables
+- [ ] Implement mask uploading
+- [ ] Fix 'Thickness' function bug
+- [ ] Add parcellation visualization to Subject collapse
+- [ ] Add p-values to tables
 
 #### Catch/raise Errors
 - [X] ~~'No subjects imported'~~
