@@ -61,13 +61,13 @@
     - [X] ~~Add 'Include segmentation data' option~~
     - [X] ~~Add 'Include Std.Dev' option~~
 - [ ] Fix reactive layout
-    - [ ] Fix zoom loading (make it 80%)
+    - [X] ~~Fix zoom loading (make it 80%)~~
     - [X] ~~Fix banner in small screens~~
     - [X] ~~Fix subject list/counter card position in small screens~~
     - [ ] Fix subject collapse in small screens
     - [ ] Fix quality collapse in small screens
     - [ ] Fix graph rows in small screens
-- [ ] Add Loading property to graphs/tables
+- [X] ~~Add Loading property to graphs/tables~~
 - [ ] Implement mask uploading
 - [ ] Fix 'Thickness' function bug
 - [ ] Add parcellation visualization to Subject collapse
