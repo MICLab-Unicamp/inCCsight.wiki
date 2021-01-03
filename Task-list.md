@@ -71,13 +71,13 @@
     - [ ] Fix graph rows in small screens
 - [X] ~~Add Loading property to graphs/tables~~
 - [X] ~~Implement mask uploading~~
+- [X] ~~Make 'Remove subject' button in Subject collapse work~~
+- [X] Quality control using statistical outliers
+    - [X] Implement outlier detection
+    - [X] Indicate quality control parameter in the Quality collapse
 - [ ] Fix 'Thickness' function bug
 - [ ] Add parcellation visualization to Subject collapse
 - [ ] Add p-values to tables
-- [ ] Quality control using statistical outliers
-    - [ ] Implement outlier detection
-    - [ ] Indicate quality control parameter in the Quality collapse
-- [ ] Make 'Remove subject' button in Subject collapse work
 
 #### Catch/raise Errors
 - [X] ~~'No subjects imported'~~
