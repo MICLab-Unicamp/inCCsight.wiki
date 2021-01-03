@@ -78,6 +78,7 @@
 - [ ] Fix 'Thickness' function bug
 - [ ] Add parcellation visualization to Subject collapse
 - [ ] Add p-values to tables
+- [ ] When some Subject[category] == NaN, make extra line with 'the rest'
 
 #### Catch/raise Errors
 - [X] ~~'No subjects imported'~~
