@@ -42,6 +42,7 @@
 - [ ] Add scalar selection to quality collapse
 - [ ] On callback: Update tables before graphs
 - [ ] Print configuration before start processing (add comment on how to interrupt program, consider OS)
+- [ ] Change dict ids so 'index' is always only the subject id
 
 #### Relevant
 - [X] ~~Fix parent folder input bug~~
