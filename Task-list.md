@@ -62,29 +62,27 @@
     - [X] ~~Add 'Include segmentation data' option~~
     - [X] ~~Add 'Include Std.Dev' option~~
 - [X] ~~Add .gitignore file and apply it~~
-- [ ] Fix reactive layout
-    - [X] ~~Fix zoom loading (make it 80%)~~
-    - [X] ~~Fix banner in small screens~~
-    - [X] ~~Fix subject list/counter card position in small screens~~
-    - [ ] Fix subject collapse in small screens
-    - [ ] Fix quality collapse in small screens
-    - [ ] Fix graph rows in small screens
+- [X] ~~Add p-values to tables~~
 - [X] ~~Add Loading property to graphs/tables~~
 - [X] ~~Implement mask uploading~~
 - [X] ~~Make 'Remove subject' button in Subject collapse work~~
 - [X] Quality control using statistical outliers
     - [X] Implement outlier detection
     - [X] Indicate quality control parameter in the Quality collapse
+- [X] Fix reactive layout
+    - [X] ~~Fix zoom loading (make it 80%)~~
+    - [X] ~~Fix banner in small screens~~
+    - [X] ~~Fix subject list/counter card position in small screens~~
+    - [X] ~~Set page min width~~
 - [ ] Fix 'Thickness' function bug
 - [ ] Add parcellation visualization to Subject collapse
-- [ ] Add p-values to tables
 - [ ] When some Subject[category] == NaN, make extra line with 'the rest'
+- [ ] Optimize callbacks: try updating only data, not all graph
 
 #### Catch/raise Errors
 - [X] ~~'No subjects imported'~~
 
 #### Future?
-- [ ] Optimize callbacks: try updating only data, not all graph
 - [ ] Interactivity: Open subject collapse upon clicking graphs
 - [ ] 3D Segmentation and Visualization
 - [ ] Make initial .exe file with window
