@@ -39,8 +39,8 @@
 - [X] ~~Export all structured parcellation data~~
 - [X] ~~Fix 'Fissure plot' proportions~~
 - [X] ~~Add exit button to Quality and Subject collapse~~
-- [ ] Add scalar selection to quality collapse
-- [ ] On callback: Update tables before graphs
+- [X] ~~Add scalar selection to quality collapse~~
+- [X] ~~On callback: Update tables before graphs~~
 - [ ] Print configuration before start processing (add comment on how to interrupt program, consider OS)
 - [ ] Change dict ids so 'index' is always only the subject id
 
