@@ -74,7 +74,8 @@
     - [X] ~~Fix banner in small screens~~
     - [X] ~~Fix subject list/counter card position in small screens~~
     - [X] ~~Set page min width~~
-- [ ] Fix 'Thickness' function bug
+- [X] ~~Fix 'Thickness' function bug~~
+- [X] ~~Add p-value bubble plot~~
 - [ ] Add parcellation visualization to Subject collapse
 - [ ] When some Subject[category] == NaN, make extra line with 'the rest'
 - [ ] Optimize callbacks: try updating only data, not all graph
